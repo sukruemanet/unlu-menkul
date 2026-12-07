@@ -85,6 +85,15 @@ function initHeroPaginationLine(swiper) {
 
 initHeroPaginationLine(heroSwiper);
 
+document.querySelectorAll(".hero-swiper").forEach((el) => {
+  const swiper = el.swiper;
+  if (!swiper || swiper.slides.length > 1) return;
+  const controls = (el.closest(".hero-content") || document).querySelector(".heroo-slide-contol");
+  if (controls) controls.style.display = "none";
+  swiper.allowTouchMove = false;
+  el.style.cursor = "default";
+});
+
 //Widget Slider
 var widgetSwiper = new Swiper(".widget-swiper", {
   slidesPerView: 1,
