@@ -668,7 +668,9 @@ header {
     .menu-header {
       background: $dark-blue;
       color: #fff;
-      padding: 20px 0;
+      box-sizing: border-box;
+      height: 9rem;
+      padding: 3rem 0 1rem;
       display: flex;
       align-items: center;
       gap: 15px;
@@ -721,7 +723,7 @@ header {
 
       ul {
         list-style: none;
-        height: calc(100dvh - 24rem);
+        height: calc(100dvh - 26rem);
         overflow-y: auto;
       }
 
